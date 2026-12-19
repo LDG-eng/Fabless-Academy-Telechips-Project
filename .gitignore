@@ -1,0 +1,32 @@
+# OS and editor artifacts
+.DS_Store
+*.swp
+*.swo
+*.bak
+*.bak_*
+
+# Python environments and caches
+.env
+.env.*
+!.env.example
+!.env.*.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Model weights and binaries (never commit)
+*.onnx
+*.pt
+*.pth
+*.enlight
+*.tflite
+*.bin
+*.so
+*.o
+*.a
+*.rom
+*.exe
+*.dll
